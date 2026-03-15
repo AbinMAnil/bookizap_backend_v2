@@ -1,0 +1,25 @@
+version: '3.8'
+
+services:
+  db:
+    image: mysql:8.0
+    container_name: saloon_db
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: root_password
+      MYSQL_DATABASE: saloon_booking
+      MYSQL_USER: saloon_user
+      MYSQL_PASSWORD: saloon_password
+    ports:
+      - "3307:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+
+  redis:
+    image: redis:6.2-alpine
+    container_name: saloon_redis
+    ports:
+      - "6385:6379"
+
+volumes:
+  mysql_data:

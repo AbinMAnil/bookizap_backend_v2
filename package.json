@@ -1,0 +1,47 @@
+{
+  "name": "saloon_backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/server.ts",
+    "dev": "tsx watch src/server.ts",
+    "seed": "tsx seed-master-services.ts",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "migrate": "tsx migrate-negotiation.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.13.6",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^4.22.1",
+    "helmet": "^8.1.0",
+    "i18next": "^25.8.18",
+    "i18next-http-middleware": "^3.9.2",
+    "ioredis": "^5.6.0",
+    "joi": "^18.0.2",
+    "morgan": "^1.10.1",
+    "mysql2": "^3.19.1",
+    "razorpay": "^2.9.6",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/i18next": "^12.1.0",
+    "@types/ioredis": "^5.0.0",
+    "@types/morgan": "^1.9.10",
+    "@types/node": "^25.5.0",
+    "@types/swagger-jsdoc": "^6.0.4",
+    "@types/swagger-ui-express": "^4.1.8",
+    "nodemon": "^3.1.14",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
